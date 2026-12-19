@@ -322,6 +322,15 @@ Six problèmes : **n = 60** (incertitude ±0,2R au moins : le +0,9R est mal conn
   ]}
 />
 
+
+## Visualiser le scénario
+
+<PriceChart title="Un backtest se lit en série, pas trade par trade" subtitle="La courbe peut être irrégulière et rester positive ; il faut mesurer l'expectancy, le drawdown et la stabilité." candles={[{"t":"1","o":99.85,"h":100.3,"l":99.55,"c":100,"v":70},{"t":"2","o":100,"h":101.3,"l":99.7,"c":101,"v":99},{"t":"3","o":101,"h":101.3,"l":100.2,"c":100.5,"v":128},{"t":"4","o":100.5,"h":102.3,"l":100.2,"c":102,"v":157},{"t":"5","o":102,"h":102.3,"l":100.9,"c":101.2,"v":76},{"t":"6","o":101.2,"h":101.5,"l":100.10000000000001,"c":100.4,"v":105},{"t":"7","o":100.4,"h":102.1,"l":100.10000000000001,"c":101.8,"v":134},{"t":"8","o":101.8,"h":103.3,"l":101.5,"c":103,"v":163},{"t":"9","o":103,"h":103.3,"l":101.9,"c":102.2,"v":82},{"t":"10","o":102.2,"h":104.3,"l":101.9,"c":104,"v":111},{"t":"11","o":104,"h":104.3,"l":103.10000000000001,"c":103.4,"v":140},{"t":"12","o":103.4,"h":105.5,"l":103.10000000000001,"c":105.2,"v":169},{"t":"13","o":105.2,"h":105.5,"l":103.8,"c":104.1,"v":88},{"t":"14","o":104.1,"h":106.3,"l":103.8,"c":106,"v":117}]} markers={[{"index":4,"label":"Série de pertes","tone":"red","position":"below"},{"index":9,"label":"Reprise","tone":"green","position":"above"}]} showVolume />
+
+> **À retenir :** graphique synthétique destiné à l'apprentissage ; il ne constitue ni une donnée historique ni un signal de marché.
+
+<EquityCurveChart title="Exemple de séquence de résultats (en R)" trades={[1.2,-1,0.8,-1,1.5,-1,-1,2.1,0.7,-1,1.4,0.9,-1,1.8]} />
+
 ## Prochain chapitre
 
 Cent trades à la main, c'est un an de marché ; dix ans de swings, c'est impossible à la main. Le chapitre suivant passe au code : préparer et nettoyer des données OHLC, comprendre la différence entre backtest vectorisé et event-driven, simuler coûts, spread et slippage honnêtement, produire expectancy, profit factor et drawdown, avec un script Python complet, commenté et prêt à adapter.
