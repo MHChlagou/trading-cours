@@ -156,6 +156,18 @@ La règle d'emboîtement : **un sweep de petite échelle se trade dans le sens d
 
 Ces deux exemples montrent la même séquence et deux verdicts différents. Le sweep n'est jamais un signal ; c'est le premier élément d'une lecture qui doit passer par la structure, la zone de retour et le ratio.
 
+## Atelier graphique : sweep confirmé ou cassure ?
+
+Le niveau horizontal représente des plus bas proches. Dans le scénario illustré, une mèche passe sous le niveau puis la clôture revient au-dessus. La réaction qui suit doit encore être évaluée : un sweep n'est pas, à lui seul, un signal d'achat.
+
+<ChartChallenge title="Que montre la séquence ?" prompt="Observez la réaction après le passage sous les plus bas égaux. Quel scénario correspond le mieux à la définition étudiée ?" candles={[
+  {t:"1",o:102,h:103,l:101,c:102},{t:"2",o:102,h:102.5,l:100.2,c:101},
+  {t:"3",o:101,h:102,l:100.1,c:101.4},{t:"4",o:101.4,h:101.8,l:99.2,c:100.8},
+  {t:"5",o:100.8,h:102.8,l:100.5,c:102.6},{t:"6",o:102.6,h:104,l:102.2,c:103.8},
+  {t:"7",o:103.8,h:104.5,l:103,c:104.2},{t:"8",o:104.2,h:105.2,l:103.9,c:105}
+]} levels={[{price:100,label:"Plus bas égaux",tone:"gold"}]} markers={[{index:3,label:"Mèche sous le niveau",tone:"red",position:"below"},{index:5,label:"Réaction haussière",tone:"green",position:"above"}]} options={["La mèche sous le niveau, suivie d'une clôture de retour au-dessus et d'une réaction haussière, est compatible avec un sweep confirmé dans cet exemple.","Toute mèche sous un niveau prouve automatiquement un sweep exploitable.","La séquence prouve une cassure baissière durable."]} answer={0} explanation="Le prix traverse le niveau par la mèche, clôture de retour au-dessus, puis montre une réaction haussière. C'est compatible avec le scénario de sweep étudié. Il faut néanmoins vérifier le contexte, les coûts, l'invalidation et les règles de la stratégie avant toute décision."} />
+
+
 ## Deux trades sur un sweep
 
 Reconstitutions pédagogiques : le même sweep, deux exécutions.

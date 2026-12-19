@@ -160,6 +160,20 @@ Trois usages de cet emboîtement :
 
 Le nombre : comme pour les niveaux, **peu de FVG tracés, bien choisis**. Les FVG d'unité supérieure non mitigés (H4, D) au-dessus et en dessous du prix ; les FVG de l'unité de structure dans la séquence en cours ; les FVG d'exécution uniquement au moment d'entrer, puis effacés.
 
+## Visualiser un FVG haussier et son retour
+
+Dans cette séquence synthétique, le plus haut de la première bougie reste sous le plus bas de la troisième : l'espace entre les deux forme le FVG haussier selon la définition à trois bougies utilisée dans ce cours. La zone n'est pas une promesse de réaction.
+
+<PriceChart title="FVG haussier : formation puis retour dans la zone" subtitle="Exemple OHLC illustratif ; le rectangle correspond à l'intervalle entre le high de la bougie 1 et le low de la bougie 3." candles={[
+  {t:"1",o:98,h:100,l:97.5,c:99.5},{t:"2",o:99.5,h:104,l:99,c:103.5},
+  {t:"3",o:103.5,h:106,l:103,c:105.5},{t:"4",o:105.5,h:107,l:104.8,c:106.5},
+  {t:"5",o:106.5,h:106.8,l:102.5,c:103.2},{t:"6",o:103.2,h:104,l:101.8,c:102.5},
+  {t:"7",o:102.5,h:105,l:102.2,c:104.6},{t:"8",o:104.6,h:106,l:104,c:105.8}
+]} zones={[{from:2,to:7,low:100,high:103,label:"FVG haussier (100–103)",tone:"gold"}]} markers={[{index:2,label:"Bougie 3 : FVG formé",tone:"gold",position:"above"},{index:5,label:"Retour dans la zone",tone:"green",position:"below"}]}/>
+
+Pour qualifier un FVG, vérifiez les trois bougies et les prix exacts, puis observez la réaction au retour. Un comblement partiel ou total n'implique pas automatiquement une entrée rentable.
+
+
 ## Deux trades sur un FVG
 
 Reconstitutions pédagogiques : le même FVG, deux façons de l'utiliser.

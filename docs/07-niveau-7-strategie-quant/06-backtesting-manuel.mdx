@@ -151,6 +151,16 @@ Un backtest manuel qui applique ces parades reste **optimiste** de quelques dixi
 </svg>
 </Figure>
 
+## Pourquoi l'ordre des trades compte
+
+Les deux séries ci-dessous contiennent exactement les mêmes résultats, mais dans un ordre différent. Le total final est identique ; le drawdown intermédiaire peut différer. C'est pourquoi un backtest ne doit pas rapporter uniquement le rendement final.
+
+<EquityCurveChart title="Série A : pertes regroupées au début" trades={[-1,-1,-1,2,2,1,-1,2,1,1]}/>
+<EquityCurveChart title="Série B : résultats alternés" trades={[2,-1,1,-1,2,-1,2,1,-1,1]}/>
+
+Comparez le drawdown maximal, la durée de récupération et la stabilité du système. Ces séquences sont pédagogiques et ne remplacent pas un backtest incluant spread, commissions, slippage et règles d'exécution réalistes.
+
+
 ## Deux trades du replay
 
 Deux lignes tirées d'un backtest manuel du setup 1, avec ce que le protocole y a changé.

@@ -206,6 +206,28 @@ Deux heures plus tard, le trader voit en M1 une bougie identique : longue mèche
 
 :::
 
+## Lire une séquence de prix, pas une bougie isolée
+
+Le schéma anatomique explique les quatre prix d'une bougie. Le graphique ci-dessous montre comment ces bougies s'enchaînent. Les prix sont synthétiques : ils servent à apprendre à lire OHLC, pas à représenter une cotation réelle.
+
+<PriceChart title="Séquence OHLC : progression, respiration, reprise" subtitle="Chaque chandelier représente une période ; observez les clôtures et les mèches en contexte." candles={[
+  {t:"09:00",o:1.0820,h:1.0830,l:1.0815,c:1.0828},
+  {t:"09:15",o:1.0828,h:1.0840,l:1.0824,c:1.0837},
+  {t:"09:30",o:1.0837,h:1.0844,l:1.0831,c:1.0840},
+  {t:"09:45",o:1.0840,h:1.0846,l:1.0835,c:1.0838},
+  {t:"10:00",o:1.0838,h:1.0841,l:1.0829,c:1.0832},
+  {t:"10:15",o:1.0832,h:1.0838,l:1.0828,c:1.0836},
+  {t:"10:30",o:1.0836,h:1.0848,l:1.0834,c:1.0846},
+  {t:"10:45",o:1.0846,h:1.0855,l:1.0842,c:1.0852},
+  {t:"11:00",o:1.0852,h:1.0857,l:1.0847,c:1.0850},
+  {t:"11:15",o:1.0850,h:1.0862,l:1.0849,c:1.0860},
+  {t:"11:30",o:1.0860,h:1.0868,l:1.0856,c:1.0865},
+  {t:"11:45",o:1.0865,h:1.0870,l:1.0861,c:1.0867}
+]} />
+
+À retenir : une mèche isolée ne prouve pas un rejet durable. Attendez la clôture, comparez-la aux bougies voisines et replacez-la dans la structure et l'unité de temps choisies.
+
+
 ## Exercices
 
 <Exercise n={1} title="Lire quatre bougies">

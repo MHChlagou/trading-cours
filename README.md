@@ -106,3 +106,10 @@ Le script crée uniquement les fichiers absents. Les chapitres déjà rédigés 
 ## Avertissement
 
 Contenu strictement éducatif. Le trading comporte un risque élevé de perte en capital. Voir la page Avertissement du site.
+
+
+## Premium visual learning components
+
+The course provides reusable MDX components: PriceChart for annotated OHLC candles, ChartChallenge for chart-reading exercises with delayed feedback, RiskCalculator for position-sizing practice, and EquityCurveChart for cumulative R and drawdown visualisation. Existing Figure, TradeExample, Exercise, Solution, Quiz and Checklist components remain available.
+
+Use synthetic OHLC values only as clearly labelled teaching examples. Never present them as live quotes or historical evidence. Historical case studies must identify their instrument, data source, timezone, timeframe, period and known execution costs. Each major concept should include a definition, annotated chart, counterexample, worked case and unannotated learner exercise.

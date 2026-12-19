@@ -200,6 +200,13 @@ Trois cas pratiques supplémentaires :
 
 **Cas C, deux positions le même jour.** Compte 5 000 €, budget 50 € par trade. Un premier trade est ouvert avec 50 € de risque ; une seconde idée se présente. Le budget de la seconde est aussi 50 €, mais le risque ouvert total devient 100 €, soit 2 % : c'est le sujet des budgets quotidiens (chapitre 6) et du risque agrégé (chapitre 5). Le position sizing d'un trade ne dit rien de l'ensemble.
 
+### Calculateur interactif : du stop à la taille
+
+Modifiez les paramètres pour observer comment le budget de risque et la distance du stop déterminent la taille théorique. Le stop vient de l'invalidation de l'analyse ; on calcule ensuite la taille, jamais l'inverse.
+
+<RiskCalculator initialBalance={5000} initialRisk={0.5} initialStop={35} valuePerPoint={1} currency="€" />
+
+
 ## Deux trades décortiqués
 
 Reconstitutions pédagogiques : la même analyse, deux calculs de taille.
