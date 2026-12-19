@@ -8,6 +8,7 @@ import PriceChart from '@site/src/components/PriceChart';
 import ChartChallenge from '@site/src/components/ChartChallenge';
 import RiskCalculator from '@site/src/components/RiskCalculator';
 import EquityCurveChart from '@site/src/components/EquityCurveChart';
+import LessonVisual from '@site/src/components/LessonVisual';
 
 // Composants disponibles dans tous les fichiers Markdown sans import.
 export default {
@@ -22,4 +23,5 @@ export default {
   ChartChallenge,
   RiskCalculator,
   EquityCurveChart,
+  LessonVisual,
 };

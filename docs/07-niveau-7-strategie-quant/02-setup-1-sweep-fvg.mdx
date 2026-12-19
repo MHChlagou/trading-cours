@@ -43,7 +43,7 @@ Le bloc 1 se vérifie en deux minutes à 8 h 30 et en trente secondes à chaque 
 
 ## Le déclencheur précis, critère par critère
 
-Le bloc 2, pour un achat (le short est symétrique). Tous les critères marqués **obligatoire** doivent être présents ; les optionnels modulent.
+<LessonVisual title="Setup sweep + FVG : ordre des validations" kind="flow" items={[{"label":"Contexte","detail":"Niveau de liquidité pertinent et session définie."},{"label":"Sweep","detail":"Prise de liquidité ; pas une entrée automatique."},{"label":"Displacement","detail":"Déplacement qui confirme une réaction."},{"label":"FVG","detail":"Zone de repli potentielle, à valider."},{"label":"Risque","detail":"Entrée, invalidation et taille calculées avant l'ordre."}]} />
 
 **S1 · Sweep (obligatoire).** Une bougie M5 (ou M15) dont le plus bas dépasse le réservoir préparé d'au moins **2 ticks** sur MES (0,5 point ; 4 ticks sur MNQ, 1 point) et d'au plus 1,5 ATR M15 (au-delà, c'est une cassure candidate), et qui **clôture au-dessus** du réservoir. Le sweep est daté et son plus bas noté (c'est l'ancre du stop).
 

@@ -9,7 +9,7 @@ Une fiche écrite est une hypothèse. Le backtest la confronte au passé : on re
 
 ## Le protocole bar par bar sans triche
 
-Le seul protocole valable est celui où l'on **ne voit jamais la bougie suivante** avant d'avoir décidé. Toute plateforme sérieuse a un mode « replay » (lecture bougie par bougie) ; à défaut, on masque la partie droite de l'écran. La règle : à chaque bougie, on répond aux questions de la fiche dans l'ordre, on écrit la réponse, puis seulement on avance.
+<LessonVisual title="Backtest manuel : supprimer le regard vers le futur" kind="flow" items={[{"label":"Masquer la suite","detail":"N'afficher que les données disponibles à cet instant."},{"label":"Appliquer les règles","detail":"Aucune modification de la fiche en cours de test."},{"label":"Enregistrer","detail":"Noter entrée, stop, sortie, coûts et contexte."},{"label":"Avancer","detail":"Révéler la bougie suivante seulement après la décision."}]} />
 
 1. **Préparer la séance comme en réel.** Avant de lancer le replay du jour J, on s'arrête à la clôture de la veille : on note le régime (matrice), la structure quotidienne et H1, la liste des réservoirs préparés, l'ADR ou l'ATR, le calendrier du jour (on a le droit de savoir qu'un CPI tombe à 14 h 30 ; on n'a pas le droit de savoir ce qu'il a dit). Ces lignes vont dans la feuille de collecte **avant** de voir la première bougie du jour.
 2. **Avancer bougie par bougie sur l'unité d'exécution.** À chaque bougie M5 (ou M15, ou H4 pour un swing), on pose les questions du bloc 2 dans l'ordre : S1 ? S2 ? S3 ? Chaque « oui » se date. Quand un signal est complet, on note **immédiatement** l'entrée prévue, le stop, la taille, C1, C2, la variante, avant d'avancer d'une seule bougie.

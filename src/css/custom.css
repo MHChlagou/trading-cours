@@ -580,3 +580,47 @@ h1, h2, h3 {
 .tm-equity-chart figcaption span { color:var(--tm-muted); font-size:.8rem; }
 .tm-equity-chart svg { display:block; width:100%; height:auto; }
 @media(max-width:600px) { .tm-risk-fields,.tm-risk-results { grid-template-columns:1fr; } .tm-chart-challenge,.tm-risk-calculator,.tm-market-chart,.tm-equity-chart { padding:.8rem; } }
+
+
+/* ---------- Schémas pédagogiques compacts ---------- */
+.tm-lesson-visual {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem;
+  border: 1px solid var(--tm-line);
+  border-radius: 12px;
+  background: var(--ifm-background-surface-color, var(--tm-surface));
+}
+.tm-lesson-visual__heading { display: grid; gap: .25rem; margin-bottom: .9rem; }
+.tm-lesson-visual__heading strong { font-family: 'Archivo', sans-serif; font-size: 1rem; }
+.tm-lesson-visual__heading > span,
+.tm-lesson-visual__detail { color: var(--tm-muted); font-size: .88rem; line-height: 1.45; }
+.tm-lesson-visual__items { display: flex; align-items: stretch; gap: .45rem; }
+.tm-lesson-visual__item {
+  display: flex; flex: 1 1 0; min-width: 0; flex-direction: column; gap: .35rem;
+  padding: .8rem; border: 1px solid var(--tm-line); border-top: 3px solid var(--tm-gold);
+  border-radius: 8px; background: var(--tm-surface);
+}
+.tm-lesson-visual__item--green { border-top-color: var(--tm-green); }
+.tm-lesson-visual__item--red { border-top-color: var(--tm-red); }
+.tm-lesson-visual__index, .tm-lesson-visual__meta {
+  color: var(--tm-gold); font-family: var(--ifm-font-family-monospace); font-size: .7rem;
+  letter-spacing: .06em; text-transform: uppercase;
+}
+.tm-lesson-visual__item strong { font-size: .9rem; line-height: 1.25; }
+.tm-lesson-visual__arrow { align-self: center; flex: 0 0 auto; color: var(--tm-gold); font-size: 1.2rem; font-weight: 700; }
+.tm-lesson-visual--compare .tm-lesson-visual__items,
+.tm-lesson-visual--grid .tm-lesson-visual__items { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.tm-lesson-visual--timeline .tm-lesson-visual__item { border-top: 0; border-bottom: 3px solid var(--tm-gold); }
+.tm-lesson-visual--stack .tm-lesson-visual__items { display: grid; gap: .35rem; max-width: 680px; margin: 0 auto; }
+.tm-lesson-visual--stack .tm-lesson-visual__item { flex-direction: row; align-items: center; justify-content: space-between; }
+.tm-lesson-visual--stack .tm-lesson-visual__detail { max-width: 58%; text-align: right; }
+.tm-lesson-visual__foot { margin-top: .75rem; color: var(--tm-muted); font-size: .72rem; }
+@media (max-width: 650px) {
+  .tm-lesson-visual__items { flex-direction: column; }
+  .tm-lesson-visual__arrow { transform: rotate(90deg); }
+  .tm-lesson-visual--timeline .tm-lesson-visual__arrow { transform: rotate(90deg); }
+  .tm-lesson-visual--compare .tm-lesson-visual__items,
+  .tm-lesson-visual--grid .tm-lesson-visual__items { grid-template-columns: 1fr; }
+  .tm-lesson-visual--stack .tm-lesson-visual__item { flex-direction: column; align-items: flex-start; }
+  .tm-lesson-visual--stack .tm-lesson-visual__detail { max-width: none; text-align: left; }
+}

@@ -45,7 +45,7 @@ Le script le montre ensuite sur des prix : une marche aléatoire de 2 000 jours,
 
 ## In-sample contre out-of-sample
 
-La parade de base : ne jamais juger une règle sur les données qui ont servi à la choisir. On sépare l'historique en deux : la partie **in-sample** (IS), sur laquelle on a le droit de regarder, d'ajuster, d'optimiser ; et la partie **out-of-sample** (OOS), qu'on ne touche pas, qu'on ne regarde pas, jusqu'au jour où la fiche est figée ; alors, une seule fois, on l'y applique. Le résultat OOS est la seule mesure honnête de ce que la fiche vaut sur des données qu'elle n'a pas vues.
+<LessonVisual title="Séparer conception et validation" kind="flow" items={[{"label":"In-sample","detail":"Développer et calibrer la stratégie."},{"label":"Validation","detail":"Choisir les règles de test avant d'observer les résultats."},{"label":"Out-of-sample","detail":"Tester sur des données non utilisées pour concevoir."},{"label":"Walk-forward","detail":"Répéter le cycle sur plusieurs fenêtres chronologiques."}]} />
 
 Le script applique le meilleur jeu in-sample (+15,2R, +0,76R par trade) à la seconde moitié : **33 trades, −4,5R, −0,14R par trade**. Le système n'a jamais existé ; il n'y avait que le bruit de la première moitié.
 

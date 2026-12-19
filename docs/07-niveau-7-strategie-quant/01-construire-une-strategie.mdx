@@ -55,7 +55,7 @@ Une nuance : le trading discrétionnaire existe et n'est pas condamné par ce co
 
 ## Contexte, signal, exécution : les trois blocs
 
-Toute stratégie du cours s'organise en trois blocs, dans cet ordre, et chacun répond à une question.
+<LessonVisual title="Une stratégie testable tient en trois blocs" kind="flow" items={[{"label":"Contexte","detail":"Quand et où la stratégie est autorisée."},{"label":"Signal","detail":"Conditions observables qui déclenchent l'idée."},{"label":"Exécution","detail":"Entrée, stop, taille, sorties et coûts."}]} />
 
 **Bloc 1 · Contexte : est-ce le moment de chercher ?** Il filtre. Il contient : le marché et l'unité de temps ; la fenêtre horaire (killzones, session, niveau 3 et 6) ; le régime autorisé (la case de la matrice, niveau 5) ; la structure HTF requise (le sens, l'état : repli, extension, transition ; niveau 2) ; le positionnement et le calendrier (COT, funding, annonces ; niveaux 4 et 5) ; les niveaux préparés (le range de référence, les zones HTF, niveau 3 et 4). Si le contexte n'est pas réuni, **on ne regarde même pas** le bloc 2. C'est le bloc qui économise le plus de pertes : la majorité des mauvais trades sont de bons signaux dans un mauvais contexte.
 

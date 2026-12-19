@@ -9,7 +9,7 @@ Le niveau 7 a construit une fiche, l'a mesurée, l'a validée. Deux questions se
 
 ## Automatiser une stratégie : architecture minimale
 
-On n'automatise que ce qui est **validé** (chapitre 9) et **entièrement mécanique** (chapitre 1 : critères chiffrés, pas de « presque »). Le setup 1 dans sa version stricte l'est ; le setup 3, avec sa lecture macro du week-end, ne l'est qu'à moitié (le déclencheur H4 s'automatise, le verdict macro reste humain). L'architecture minimale d'un automate de trading tient en cinq briques, qui sont exactement les blocs de la fiche plus le journal.
+<LessonVisual title="Une architecture d'automatisation sûre" kind="flow" items={[{"label":"Données","detail":"Validation, fraîcheur et cohérence des prix."},{"label":"Stratégie","detail":"Règles déterministes et versionnées."},{"label":"Risque","detail":"Limites indépendantes et contrôles pré-trade."},{"label":"Exécution","detail":"Ordres, suivi des rejets et état des positions."},{"label":"Surveillance","detail":"Alertes, journal et arrêt d'urgence."}]} />
 
 1. **Données** : un flux de bougies (ou de ticks) propre, horodaté dans le bon fuseau, avec détection des trous et des retards ; si le flux s'arrête, l'automate doit **le savoir** et cesser d'agir.
 2. **Signal** : la fonction qui, à chaque bougie close, répond « signal complet / incomplet / absent » et produit entrée, stop, cibles ; c'est le moteur event-driven du chapitre 7, en direct au lieu d'en replay ; le même code, si possible littéralement le même (un backtest et un automate qui utilisent deux codes différents finissent toujours par diverger).

@@ -51,7 +51,7 @@ Un exemple chiffré : le S&P à 5 300, un call de strike 5 300 à 30 jours coût
 
 ## Delta, gamma, theta, vega : ce que chacun mesure
 
-Le prix d'une option dépend de cinq choses : le prix du sous-jacent, le strike, le temps restant, la volatilité attendue et les taux. Les **grecques** mesurent la sensibilité de la prime à chacune de ces variables. Quatre comptent pour un trader directionnel.
+<LessonVisual title="Les quatre grecques principales" kind="grid" items={[{"label":"Delta","detail":"Sensibilité du prix de l'option au sous-jacent."},{"label":"Gamma","detail":"Variation du delta quand le sous-jacent bouge."},{"label":"Theta","detail":"Effet du temps qui passe sur la valeur."},{"label":"Vega","detail":"Sensibilité à la volatilité implicite."}]} />
 
 **Delta** : de combien la prime bouge quand le sous-jacent bouge d'un point. Un call ATM a un delta d'environ 0,5 (il gagne 0,5 point quand le S&P gagne 1 point) ; un call profondément ITM tend vers 1 ; un call OTM vers 0 ; les puts ont un delta négatif (−0,5 ATM). Le delta se lit aussi comme une **probabilité approximative** que l'option finisse dans la monnaie (un call de delta 0,30 a environ 30 % de chances de finir ITM), et comme l'**équivalent en sous-jacent** de la position : détenir un call de delta 0,5 sur ES revient, pour un petit mouvement, à être long 0,5 contrat ES.
 

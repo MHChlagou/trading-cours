@@ -9,7 +9,7 @@ Le niveau 2 a appris à lire ce que le prix fait : structure, niveaux, volatilit
 
 ## La logique de la liquidité : pourquoi le prix va la chercher
 
-Reprenez le carnet d'ordres du niveau 0. Pour acheter 2 000 contrats ES sans faire décoller le prix, un fonds a besoin de 2 000 contrats à vendre en face de lui. Où trouve-t-il des vendeurs en quantité ? À deux endroits :
+<LessonVisual title="La séquence de lecture SMC" kind="flow" items={[{"label":"Liquidité","detail":"Zones où des ordres conditionnels peuvent se concentrer."},{"label":"Sweep","detail":"Le prix traverse le niveau et déclenche des ordres."},{"label":"Réaction","detail":"Observer si le marché rejette ou accepte les nouveaux prix."},{"label":"Confirmation","detail":"La structure et le contexte déterminent la lecture, pas le seul sweep."}]} />
 
 - **Là où des ordres limites de vente attendent** : sous une résistance, des vendeurs ont posé des limites ; c'est de la liquidité passive.
 - **Là où des stops de vente vont se déclencher** : sous un plus bas évident, les acheteurs ont placé leurs stops de protection (des ordres de vente au marché, une fois déclenchés). Si le prix touche ce niveau, ces stops **vendent** en cascade : c'est de la liquidité qui apparaît d'un coup, exactement quand le prix passe.
