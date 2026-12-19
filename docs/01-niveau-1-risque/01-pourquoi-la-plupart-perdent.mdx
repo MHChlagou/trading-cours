@@ -21,7 +21,7 @@ Mais l'ordre de grandeur est robuste, il se retrouve chez tous les brokers et su
 
 ## Espérance négative par défaut : le rôle des coûts
 
-Le chapitre 1 du niveau 0 a introduit l'idée : à décisions aléatoires, l'espérance brute d'un trade est proche de zéro ; les coûts la font passer sous zéro. Chiffrons-la.
+<LessonVisual title="Comment un avantage brut disparaît" kind="flow" items={[{"label":"Résultat brut","detail":"Différence entre gains et pertes avant frais."},{"label":"Coûts","detail":"Spread, commissions, slippage et financement."},{"label":"Résultat net","detail":"L'avantage doit rester positif après tous les coûts.","tone":"green"}]} />
 
 Prenez un trader qui achète et vend au hasard EUR/USD, avec un stop et un objectif à la même distance, 20 pips. Sans coût, il gagne une fois sur deux 20 pips et perd une fois sur deux 20 pips : espérance nulle. Ajoutez 1 pip de spread et 0,5 pip de commission par aller-retour, soit 1,5 pip. Chaque trade coûte donc 1,5 pip quelle que soit l'issue : l'espérance devient **−1,5 pip par trade**, soit −7,5 % du risque à chaque fois. Sur 400 trades dans l'année, cela représente 600 pips perdus, uniquement à cause des coûts, avant tout talent ou toute erreur.
 
