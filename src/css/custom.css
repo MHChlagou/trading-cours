@@ -537,3 +537,46 @@ h1, h2, h3 {
     break-inside: avoid;
   }
 }
+
+/* Premium visual learning charts */
+.tm-market-chart,.tm-chart-challenge,.tm-risk-calculator { border:1px solid var(--tm-line); border-radius:12px; background:var(--ifm-background-surface-color,var(--ifm-background-color)); margin:1.8rem 0; overflow:hidden; }
+.tm-market-chart { padding:1rem; }
+.tm-market-chart-heading { display:grid; gap:.2rem; text-align:left; margin-bottom:.8rem; }
+.tm-market-chart-heading strong { font-family:var(--ifm-heading-font-family); font-size:1rem; }
+.tm-market-chart-heading span,.tm-chart-disclaimer { color:var(--tm-muted); font-size:.82rem; }
+.tm-market-chart-scroll { overflow-x:auto; }
+.tm-price-chart { display:block; width:100%; min-width:520px; height:auto; }
+.tm-chart-gridline { stroke:var(--tm-line); stroke-width:1; opacity:.8; }
+.tm-chart-axis { fill:var(--tm-muted); font:10px var(--ifm-font-family-monospace); }
+.tm-chart-label { font:10px var(--ifm-font-family-monospace); font-weight:600; }
+.tm-market-chart-legend { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; margin-top:.5rem; color:var(--tm-muted); font-size:.72rem; }
+.tm-market-chart-legend span { display:inline-flex; gap:.35rem; align-items:center; }
+.tm-legend-up,.tm-legend-down { width:.55rem; height:.55rem; border-radius:2px; display:inline-block; }
+.tm-legend-up { background:var(--tm-green); } .tm-legend-down { background:var(--tm-red); }
+.tm-chart-challenge,.tm-risk-calculator { padding:1.2rem; }
+.tm-chart-challenge-head h3,.tm-risk-calculator h3 { margin:.25rem 0 .4rem; }
+.tm-chart-challenge-head p { color:var(--tm-muted); }
+.tm-chart-challenge .tm-market-chart { border:0; padding:0; margin:1rem 0; }
+.tm-chart-options { border:0; padding:0; margin:1rem 0; display:grid; gap:.5rem; }
+.tm-chart-options legend { font-weight:650; margin-bottom:.5rem; }
+.tm-chart-options label { display:flex; gap:.65rem; align-items:flex-start; padding:.7rem .8rem; border:1px solid var(--tm-line); border-radius:8px; cursor:pointer; }
+.tm-chart-options label.is-selected { border-color:var(--tm-gold); background:var(--tm-surface); }
+.tm-chart-options input { margin-top:.25rem; accent-color:var(--tm-gold); }
+.tm-chart-challenge-actions { display:flex; gap:.6rem; flex-wrap:wrap; }
+.tm-chart-feedback { margin-top:1rem; padding:.9rem 1rem; border-left:3px solid var(--tm-gold); background:var(--tm-surface); border-radius:6px; }
+.tm-chart-feedback p { margin:.35rem 0 0; }
+.tm-chart-feedback.is-correct { border-left-color:var(--tm-green); } .tm-chart-feedback.is-review { border-left-color:var(--tm-red); }
+.tm-chart-disclaimer { margin:.8rem 0 0; }
+.tm-risk-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; margin:1rem 0; }
+.tm-risk-fields label { display:grid; gap:.3rem; font-size:.82rem; color:var(--tm-muted); }
+.tm-risk-fields input { width:100%; border:1px solid var(--tm-line); border-radius:7px; padding:.55rem .65rem; color:var(--ifm-font-color-base); background:var(--ifm-background-color); }
+.tm-risk-results { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; }
+.tm-risk-results div { padding:.8rem; border-radius:8px; background:var(--tm-surface); display:grid; gap:.3rem; }
+.tm-risk-results span { font-size:.72rem; color:var(--tm-muted); }
+.tm-risk-results strong { font-family:var(--ifm-font-family-monospace); font-size:1.05rem; }
+.tm-equity-chart { margin:1.8rem 0; padding:1rem; border:1px solid var(--tm-line); border-radius:12px; background:var(--ifm-background-surface-color,var(--ifm-background-color)); }
+.tm-equity-chart figcaption { display:grid; gap:.25rem; margin-bottom:.6rem; }
+.tm-equity-chart figcaption strong { font-family:var(--ifm-heading-font-family); }
+.tm-equity-chart figcaption span { color:var(--tm-muted); font-size:.8rem; }
+.tm-equity-chart svg { display:block; width:100%; height:auto; }
+@media(max-width:600px) { .tm-risk-fields,.tm-risk-results { grid-template-columns:1fr; } .tm-chart-challenge,.tm-risk-calculator,.tm-market-chart,.tm-equity-chart { padding:.8rem; } }
