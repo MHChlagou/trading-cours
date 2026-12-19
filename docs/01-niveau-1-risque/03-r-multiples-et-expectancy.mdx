@@ -9,7 +9,7 @@ Le chapitre précédent a fixé le risque de chaque trade à un montant connu d'
 
 ## Définir le R et penser tous ses trades en R
 
-**R est le risque initial du trade** : la perte en euros si le stop de départ est touché. Il est fixé au moment de l'entrée par la taille et la distance du stop, et il ne change plus. Le résultat d'un trade se lit ensuite comme un multiple de R :
+<LessonVisual title="Mesurer tous les trades avec la même unité" kind="flow" items={[{"label":"1R","detail":"Perte initiale maximale planifiée."},{"label":"+2R","detail":"Gain égal à deux fois le risque initial."},{"label":"−1R","detail":"Stop initial touché."},{"label":"Expectancy","detail":"Moyenne des résultats en R sur un échantillon."}]} />
 
 ```text
 Résultat en R = (Prix de sortie − Prix d'entrée) × Taille × Valeur du point ÷ R
