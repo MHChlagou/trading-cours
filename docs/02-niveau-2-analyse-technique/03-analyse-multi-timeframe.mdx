@@ -189,6 +189,28 @@ Autre trader, même heure. Il ne regarde que le M5 : trois LL de suite, il vend 
 
 :::
 
+## Comparer le contexte, le repli et l'exécution
+
+Ces trois graphiques sont des séquences pédagogiques séparées, avec des échelles propres à chaque unité. Ils illustrent pourquoi une baisse visible sur une petite unité peut rester un simple repli dans un contexte supérieur haussier. Ils ne représentent pas des données synchronisées d'un même marché.
+
+<PriceChart title="H4 · Contexte haussier" subtitle="Les creux et sommets progressent : le biais de contexte reste orienté à la hausse." candles={[
+  {t:"H4-1",o:100,h:104,l:99,c:103},{t:"H4-2",o:103,h:106,l:102,c:105},
+  {t:"H4-3",o:105,h:107,l:103,c:104},{t:"H4-4",o:104,h:109,l:103,c:108},
+  {t:"H4-5",o:108,h:112,l:107,c:111},{t:"H4-6",o:111,h:113,l:108,c:110},
+  {t:"H4-7",o:110,h:116,l:109,c:115}
+]} />
+<PriceChart title="M15 · Repli dans le mouvement" subtitle="Le repli est visible, mais il n'invalide pas à lui seul la structure H4." candles={[
+  {t:"M15-1",o:110,h:112,l:109,c:111},{t:"M15-2",o:111,h:112,l:108,c:109},
+  {t:"M15-3",o:109,h:110,l:106,c:107},{t:"M15-4",o:107,h:109,l:105,c:106},
+  {t:"M15-5",o:106,h:108,l:105,c:107},{t:"M15-6",o:107,h:110,l:106,c:109}
+]} />
+<PriceChart title="M5 · Reprise locale à confirmer" subtitle="Une reprise sur M5 peut aider à préciser l'exécution, sans remplacer le contexte supérieur." candles={[
+  {t:"M5-1",o:106,h:107,l:105,c:105.5},{t:"M5-2",o:105.5,h:106,l:104.5,c:105},
+  {t:"M5-3",o:105,h:107,l:104.8,c:106.8},{t:"M5-4",o:106.8,h:108,l:106.2,c:107.6},
+  {t:"M5-5",o:107.6,h:108.5,l:107,c:108.2}
+]} />
+
+
 ## Exercices
 
 <Exercise n={1} title="Attribuer les rôles">
