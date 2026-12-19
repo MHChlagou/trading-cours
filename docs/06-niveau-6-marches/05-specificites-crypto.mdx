@@ -53,7 +53,7 @@ Ce que cela change à la pratique : sur un perpétuel, le trader lit **trois pri
 
 ## Les liquidations en cascade et leurs signatures
 
-Le niveau 4 a expliqué le mécanisme du squeeze ; en crypto, il est **mécanique et visible**, parce que les liquidations sont exécutées par les plateformes elles-mêmes à des seuils calculables, et que plusieurs services les agrègent en temps réel.
+<LessonVisual title="Comment une cascade de liquidations s'auto-alimente" kind="flow" items={[{"label":"Levier élevé","detail":"Une position devient sensible à un petit mouvement adverse."},{"label":"Seuil de liquidation","detail":"La marge ne suffit plus ; la position est fermée de force."},{"label":"Ordres forcés","detail":"Les clôtures accélèrent le mouvement et consomment la liquidité."},{"label":"Cascade","detail":"D'autres positions atteignent leur seuil ; volatilité accrue."}]} />
 
 **Le seuil de liquidation.** Une position à levier a un prix de liquidation : celui auquel la marge restante ne couvre plus la marge de maintenance ; la plateforme ferme alors la position au marché (avec parfois une pénalité). En première approximation, pour un long en marge isolée avec un levier L et une marge de maintenance de 0,5 %, le prix de liquidation est environ l'entrée × (1 − 1/L + 0,005) : un long à 64 000 $ avec un levier 10 est liquidé vers 57 900 $ (−9,5 %) ; avec un levier 20, vers 61 100 $ (−4,5 %) ; avec un levier 50, vers 62 700 $ (−2 %). Les cartes de liquidation publiées par des services de données estiment, à partir des positions ouvertes et des leviers usuels, où ces seuils se concentrent : ce sont des réservoirs de liquidité au sens du niveau 3, avec l'avantage d'être **estimés en dollars**.
 
