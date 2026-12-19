@@ -79,7 +79,7 @@ Les données du script sont **synthétiques** : un processus aléatoire à queue
 
 ## Backtest vectorisé contre event-driven
 
-Il y a deux manières de rejouer le marché en code, et confondre leurs usages est la première source de résultats faux.
+<LessonVisual title="Deux architectures de backtest" kind="compare" items={[{"label":"Vectorisé","detail":"Rapide pour les règles simples ; limites sur l'ordre des événements et l'exécution."},{"label":"Event-driven","detail":"Simule les événements dans le temps ; plus fidèle, plus complexe."}]} />
 
 **Le backtest vectorisé** traite toute la série d'un coup : une colonne « position » (+1, −1, 0) calculée à partir des indicateurs, multipliée par la colonne des rendements, sommée. Dix lignes, un résultat instantané, idéal pour **explorer** (une règle a-t-elle un signe sur dix ans ?) et pour les stratégies simples sans gestion (rééquilibrage, croisements de moyennes). Le script en donne un pour illustration :
 

@@ -62,7 +62,7 @@ Ce qu'un intervalle de confiance apporte au trader : une phrase honnête. « Mon
 
 ## La simulation Monte Carlo expliquée pas à pas
 
-L'intervalle de confiance parle de la moyenne. Le trader vit autre chose : les **séquences**, les séries de pertes, le drawdown, la question « puis-je toucher −20R ? ». Pour cela on simule.
+<LessonVisual title="Monte Carlo : tester plusieurs chemins possibles" kind="flow" items={[{"label":"Échantillon","detail":"Partir des résultats observés, avec leurs limites."},{"label":"Rééchantillonner","detail":"Tirer des séquences alternatives selon une méthode définie."},{"label":"Répéter","detail":"Produire de nombreux chemins de performance."},{"label":"Lire les percentiles","detail":"Estimer les plages plausibles, pas prédire le prochain trade."}]} />
 
 L'idée est simple. On dispose de n résultats observés (les 120 trades). On les met dans une urne. On tire, avec remise, un résultat ; puis un autre ; jusqu'à en avoir 120 (ou 500, ou 1 000 : l'horizon qu'on veut regarder) ; on obtient une **séquence possible** du même système, avec la même distribution de résultats mais dans un autre ordre et avec d'autres répétitions. On note son drawdown maximal, sa plus longue série de pertes, son résultat final, et si elle est passée sous un seuil de ruine. On recommence cinq mille fois. On regarde la **distribution** de ces cinq mille drawdowns.
 
